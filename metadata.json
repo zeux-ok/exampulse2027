@@ -1,0 +1,6 @@
+{
+  "name": "ExamPulse2027",
+  "description": "2027 Indian & West Bengal Exam Dates, Syllabus, Requirements & Official Portals",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
